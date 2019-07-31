@@ -11,3 +11,5 @@ source ../venv/bin/activate
 
 # Modify this line with your own command line arguments
 python3 run_carparkagent.py -ps 120 -fn set_friendly_name
+
+deactivate
